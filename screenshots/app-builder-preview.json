@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "The Boss",
+      "hasCanvas": false,
+      "bodyTextLen": 8,
+      "bodyTextHash": "867768d6facbba96eedbdea3f89369bd9565961dca92d203a6b67e05e879947f",
+      "bodyTextPrefix": "The Boss",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "The Boss",
+      "hasCanvas": false,
+      "bodyTextLen": 8,
+      "bodyTextHash": "867768d6facbba96eedbdea3f89369bd9565961dca92d203a6b67e05e879947f",
+      "bodyTextPrefix": "The Boss",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

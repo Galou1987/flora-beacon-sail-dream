@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+
+  --color-bg: #0e0c0a;
+  --color-bg-deep: #070605;
+  --color-surface: #1c1814;
+  --color-surface-2: #262019;
+  --color-fg: #f3eadc;
+  --color-muted: #a89884;
+  --color-faint: #6f6256;
+  --color-brass: #d4a054;
+  --color-ember: #c45c3e;
+  --color-line: #342c24;
+
+  --shadow-ring: 0 0 0 1px rgba(243, 234, 220, 0.08);
+  --shadow-frame: 0 0 0 1px rgba(212, 160, 84, 0.22);
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background: var(--color-bg-deep);
+    color: var(--color-fg);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  input,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  ::selection {
+    background: var(--color-brass);
+    color: var(--color-bg);
+  }
+}
+
+.boss-field:focus {
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color-brass);
+}
+
+.boss-serious {
+  box-shadow: inset 3px 0 0 0 var(--color-ember);
+}
+
+@keyframes boss-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.boss-pulse {
+  animation: boss-pulse 1.4s ease-in-out infinite;
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boss-pulse {
+    animation: none;
+    opacity: 1;
+  }
+}
